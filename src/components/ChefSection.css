@@ -1,0 +1,94 @@
+.chef-section{
+
+padding:90px 8%;
+background:white;
+
+}
+
+.chef-section h2{
+
+text-align:center;
+font-size:42px;
+margin-bottom:10px;
+color:#222;
+
+}
+
+.chef-subtitle{
+
+text-align:center;
+color:#666;
+margin-bottom:60px;
+font-size:18px;
+
+}
+
+.chef-container{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+
+}
+
+.chef-card{
+
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 35px rgba(0,0,0,.12);
+transition:.4s;
+cursor:pointer;
+
+}
+
+.chef-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.chef-card img{
+
+width:100%;
+height:300px;
+object-fit:cover;
+
+}
+
+.chef-content{
+
+padding:25px;
+
+}
+
+.chef-content h3{
+
+font-size:24px;
+margin-bottom:15px;
+color:#222;
+
+}
+
+.chef-content p{
+
+margin:10px 0;
+color:#666;
+line-height:1.6;
+
+}
+
+.chef-dish{
+
+margin-top:18px;
+padding:15px;
+background:#fff6ef;
+border-radius:12px;
+
+}
+
+.chef-dish strong{
+
+color:#ff6600;
+
+}

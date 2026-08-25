@@ -1,0 +1,176 @@
+.popular-section{
+    padding:90px 8%;
+    background:linear-gradient(to bottom,#fff,#faf8f5);
+}
+
+.popular-section h2{
+    font-size:42px;
+    font-weight:700;
+    text-align:center;
+    margin-bottom:12px;
+    color:#222;
+}
+
+.popular-subtitle{
+    text-align:center;
+    color:#777;
+    margin-bottom:55px;
+    font-size:18px;
+}
+
+.popular-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px;
+}
+
+/* ================= Card ================= */
+
+.popular-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+    transition:.4s ease;
+    display:flex;
+    flex-direction:column;
+}
+
+.popular-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 45px rgba(1, 0, 15, 0.18);
+    background-color: #e9e2e2;
+}
+
+/* ================= Image ================= */
+
+.popular-image{
+    position:relative;
+    width:100%;
+    height:240px;
+    overflow:hidden;
+}
+
+.popular-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.popular-card:hover .popular-image img{
+    transform:scale(1.08);
+}
+
+/* ================= Rating ================= */
+
+.rating{
+    position:absolute;
+    top:16px;
+    right:16px;
+
+    background:#fff;
+    color:#ffb400;
+
+    padding:10px 16px;
+
+    border-radius:30px;
+
+    font-size:18px;
+    font-weight:700;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+/* ================= Content ================= */
+
+.popular-content{
+    padding:22px;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+    text-align:left;
+}
+
+.popular-content h3{
+    font-size:24px;
+    color:#111;
+    margin-bottom:15px;
+}
+
+.popular-content p{
+    color:#666;
+    line-height:1.8;
+    font-size:17px;
+    margin-bottom:22px;
+}
+
+/* ================= Bottom ================= */
+
+.bottom-row{
+    margin-top:auto;
+
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+
+    gap:18px;
+}
+
+.price{
+    font-size:34px;
+    font-weight:700;
+    color:#ff6600;
+}
+
+/* ================= Button ================= */
+
+.bottom-row button{
+    padding:14px 34px;
+    width: 100%;
+
+    border:none;
+    border-radius:40px;
+
+    background:linear-gradient(135deg,#ff7b00,#ffee00);
+
+    color:#0c0808;
+
+    font-size:17px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+}
+
+.bottom-row button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px rgba(255,102,0,.35);
+}
+
+/* ================= Responsive ================= */
+
+@media(max-width:1200px){
+
+    .popular-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .popular-grid{
+        grid-template-columns:1fr;
+    }
+
+    .popular-section{
+        padding:70px 20px;
+    }
+
+    .popular-image{
+        height:220px;
+    }
+
+}

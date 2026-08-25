@@ -1,0 +1,129 @@
+.category-section{
+
+padding:80px 8%;
+
+background:#fafafa;
+
+}
+
+.category-section h2{
+
+font-size:42px;
+
+text-align:center;
+
+margin-bottom:10px;
+
+}
+
+.sub-heading{
+
+text-align:center;
+
+margin-bottom:50px;
+
+color:#777;
+
+}
+
+.category-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+
+gap:30px;
+
+margin-bottom:60px;
+
+}
+
+.category-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    text-align:center;
+    padding:0;
+}
+
+.category-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.category-card.active{
+
+background:#ff6b00;
+
+color:white;
+
+}
+
+.category-card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+    display:block;
+    border-radius:20px 20px 0 0;
+}
+
+.category-card h3{
+    padding:18px;
+    margin:0;
+    font-size:22px;
+    font-weight:600;
+}
+
+.food-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+}
+
+.category-image{
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.category-image img{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 18px;
+    transition: 0.4s;
+}
+
+.category-image:hover img{
+    transform: scale(1.08);
+}
+
+.tooltip{
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: rgba(0,0,0,0.8);
+    color: white;
+
+    padding: 8px 14px;
+    border-radius: 20px;
+
+    font-size: 13px;
+    opacity: 0;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.category-image:hover .tooltip{
+    opacity: 1;
+}

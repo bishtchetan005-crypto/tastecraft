@@ -1,0 +1,24 @@
+
+
+.menu-banner{
+    width:100%;
+    margin-top:80px;
+    padding:20px 8%;
+}
+
+.menu-banner-img{
+    width:100%;
+    height:550px;
+    object-fit:cover;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+
+    transition:.4s;
+}
+
+.menu-banner-img:hover{
+    transform:scale(1.01);
+}
+
